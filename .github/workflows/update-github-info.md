@@ -13,6 +13,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -34,6 +35,7 @@ Read `notes/mona-notes.md` and follow its editorial guidance.
 Use the web-fetch tool to read:
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Also read `site/content/github-info.md`. Identify recent, practical GitHub updates that fit Mona's editorial angle and are supported by one or both official sources.
 

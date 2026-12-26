@@ -9,6 +9,8 @@ on:
 permissions:
   contents: read
 strict: true
+model: gpt-4.1
+model-routing: false
 network:
   allowed:
     - github.blog
